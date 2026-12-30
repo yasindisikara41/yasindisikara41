@@ -1,23 +1,35 @@
-# Merhaba, ben Yasin 👋
+# Merhaba, ben Yasin Dişikara 👋
 
-Dokuz Eylül Üniversitesi'nde İstatistik okuyorum ve veri bilimi alanında kariyer hedefliyorum. Bir veri setini temizlemekten model kurmaya, sonuçları yorumlamaktan modelin nerede hata yaptığını bulmaya kadar sürecin her adımıyla ilgileniyorum.
+**İstatistik öğrencisi · Veri bilimi ve makine öğrenmesi**
 
-2026 yazında otomotiv sektöründe, bir kalite departmanında staj yaptım. Kontrol kartları ve proses yeterlilik göstergeleriyle çalışırken istatistiğin üretimde nasıl kullanıldığını yerinde gördüm.
+Dokuz Eylül Üniversitesi'nde İstatistik okuyorum ve veri bilimi alanında kariyer hedefliyorum. Bir modelin skoruna bakmakla yetinmeyip nerede ve neden yanıldığını da araştırıyorum.
 
-## Öne çıkan proje
+- 🎓 **Eğitim:** Dokuz Eylül Üniversitesi, İstatistik
+- 🏭 **Deneyim:** Otomotiv sektöründe kalite departmanı stajı (2026 yazı). Kontrol kartları ve proses yeterlilik göstergeleriyle çalıştım.
+- 🔍 **İlgi alanlarım:** Sınıflandırma, model doğrulama, istatistiksel testler, veri görselleştirme
 
-### [Sensör Verileriyle Makine Arızası Tahmini](https://github.com/yasindisikara41/predictive-maintenance-r)
+## Projelerim
 
-10.000 gözlemlik sensör verisiyle makine arızalarını tahmin ettim. Yedi algoritmayı karşılaştırdım; seçtiğim rastgele orman modeli test kümesindeki 66 arızanın 56'sını yakaladı. Kaçırdığı 10 arızanın nedenini bulup modele kural tabanlı bir bileşen ekledim.
+| Proje | Öne çıkan sonuç | Yöntemler |
+|---|---|---|
+| 🔧 [Makine arızası tahmini](https://github.com/yasindisikara41/predictive-maintenance-r) | 66 arızanın 56'sı yakalandı, kaçanların nedeni bulundu | Rastgele orman, SMOTE, hata analizi |
+| 👶 [Düşük doğum ağırlığı riski](https://github.com/yasindisikara41/low-birth-weight-r) | Küçük veride en basit model karmaşık olanları geçti | Lojistik regresyon, iç içe çapraz doğrulama |
+| 🌍 [Ülkelerin mutluluğu](https://github.com/yasindisikara41/world-happiness-regression-r) | Gelirin ilişkisi sosyal desteğe göre değişiyor | Çoklu regresyon, etkileşim, varsayım kontrolleri |
+| 🧫 [E. coli proteinlerini kümeleme](https://github.com/yasindisikara41/ecoli-clustering-r) | Etiketsiz kümeler, gerçek bölgelerle %91,6 örtüştü | K-means, PAM, hiyerarşik kümeleme |
+| 🧬 [Biyoinformatik pipeline](https://github.com/yasindisikara41/mini-bioinfo-pipeline) | 81.011 DNA okumasının kalite kontrolü tek komutla | Snakemake, NanoStat, parça parça okuma |
 
-`R` · `tidyverse` · `caret` · `SMOTE` · `Rastgele Orman`
+*Bazı projeler ders kapsamında grup çalışması olarak başladı; ayrıntılar kendi sayfalarında.*
 
 ## Kullandığım araçlar
 
-- **Veri analizi ve modelleme:** R, tidyverse, ggplot2, caret
-- **İstatistik:** Hipotez testleri, regresyon, istatistiksel proses kontrol
-- **Diğer:** Excel, SAP, Git, GitHub
+| Alan | Araçlar |
+|---|---|
+| Veri analizi ve görselleştirme | R, tidyverse, ggplot2, Excel |
+| Makine öğrenmesi | caret, randomForest, e1071, pROC |
+| İstatistik | Hipotez testleri, regresyon, kümeleme, istatistiksel proses kontrol |
+| İş akışı | Git, GitHub, RStudio, Snakemake |
+| Kurumsal | SAP |
 
 ---
 
-*Statistics student at Dokuz Eylül University, pursuing a career in data science. Interested in statistical analysis and machine learning.*
+*Statistics student at Dokuz Eylül University, pursuing a career in data science. All projects include an English README.*
